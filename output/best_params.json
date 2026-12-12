@@ -1,0 +1,35 @@
+{
+  "log_target": false,
+  "models": {
+    "Ridge": {
+      "params": {
+        "alpha": 10
+      },
+      "cv_mae": 5.739026614917664
+    },
+    "Decision Tree": {
+      "params": {
+        "max_depth": 2,
+        "min_samples_leaf": 8
+      },
+      "cv_mae": 5.223404247715248
+    },
+    "Random Forest": {
+      "params": {
+        "max_depth": 5,
+        "max_features": 1.0,
+        "min_samples_leaf": 5
+      },
+      "cv_mae": 5.5668364203667595
+    },
+    "Gradient Boosting": {
+      "params": {
+        "learning_rate": 0.03,
+        "max_depth": 2,
+        "n_estimators": 200,
+        "subsample": 1.0
+      },
+      "cv_mae": 6.395254850908018
+    }
+  }
+}

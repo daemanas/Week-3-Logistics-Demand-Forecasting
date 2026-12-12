@@ -1,0 +1,25 @@
+series,model,MAE,MAPE_%,MASE,mean_level
+lines,Seasonal naive,48.05,35.6067,1.4325,127.45
+lines,Moving average (12),29.3125,23.1856,0.8739,127.45
+lines,Holt-Winters,33.776,23.376,1.007,127.45
+lines,Ridge,29.7816,21.7465,0.8879,127.45
+lines,Decision Tree,32.7481,25.9819,0.9763,127.45
+lines,Random Forest,31.9525,24.5489,0.9526,127.45
+quantity_m,Seasonal naive,1.034,41.0766,1.1761,2.6892
+quantity_m,Moving average (12),0.7657,31.8842,0.871,2.6892
+quantity_m,Holt-Winters,0.9595,40.5888,1.0914,2.6892
+quantity_m,Ridge,0.9061,39.4388,1.0307,2.6892
+quantity_m,Decision Tree,0.9056,34.1856,1.0301,2.6892
+quantity_m,Random Forest,0.874,34.296,0.9942,2.6892
+arv_value_musd,Seasonal naive,8.4353,49.3304,1.4149,20.3736
+arv_value_musd,Moving average (12),6.781,41.8005,1.1374,20.3736
+arv_value_musd,Holt-Winters,7.7413,45.9832,1.2985,20.3736
+arv_value_musd,Ridge,7.2989,46.1782,1.2243,20.3736
+arv_value_musd,Decision Tree,7.7725,44.1186,1.3037,20.3736
+arv_value_musd,Random Forest,7.3363,42.7396,1.2305,20.3736
+rdc_value_musd,Seasonal naive,7.6661,85.8596,1.5824,17.1188
+rdc_value_musd,Moving average (12),6.7788,83.8493,1.3993,17.1188
+rdc_value_musd,Holt-Winters,9.749,75.9706,2.0124,17.1188
+rdc_value_musd,Ridge,6.6004,83.7068,1.3625,17.1188
+rdc_value_musd,Decision Tree,7.6177,71.3558,1.5725,17.1188
+rdc_value_musd,Random Forest,6.8252,77.3708,1.4089,17.1188

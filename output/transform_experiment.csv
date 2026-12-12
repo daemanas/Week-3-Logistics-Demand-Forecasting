@@ -1,0 +1,9 @@
+target,model,cv_mae
+raw,Ridge,5.739026614917664
+raw,Decision Tree,5.223404247715248
+raw,Random Forest,5.5668364203667595
+raw,Gradient Boosting,6.395254850908018
+log1p,Ridge,6.035791191519897
+log1p,Decision Tree,6.095447961793257
+log1p,Random Forest,5.661154914607759
+log1p,Gradient Boosting,5.7276307774702975

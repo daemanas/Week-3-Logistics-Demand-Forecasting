@@ -1,0 +1,19 @@
+series,model,target_form,MAE
+value_musd,Ridge,level,7.5542
+value_musd,Ridge,relative,8.2718
+value_musd,Random Forest,level,7.6669
+value_musd,Random Forest,relative,7.3911
+value_musd,Gradient Boosting,level,8.2651
+value_musd,Gradient Boosting,relative,7.8376
+lines,Ridge,level,29.7816
+lines,Ridge,relative,30.8584
+lines,Random Forest,level,31.9525
+lines,Random Forest,relative,31.4328
+lines,Gradient Boosting,level,38.8835
+lines,Gradient Boosting,relative,43.2559
+quantity_m,Ridge,level,0.9061
+quantity_m,Ridge,relative,0.9137
+quantity_m,Random Forest,level,0.874
+quantity_m,Random Forest,relative,0.8203
+quantity_m,Gradient Boosting,level,1.0321
+quantity_m,Gradient Boosting,relative,0.9154

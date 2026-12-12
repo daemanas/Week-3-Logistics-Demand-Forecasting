@@ -1,0 +1,10 @@
+variant,features,Ridge,Decision Tree,Random Forest
+All default groups,17,7.5542,7.7558,7.6669
+Without lags,12,7.1342,7.7558,7.3517
+Without rolling,12,7.1806,8.3889,7.8986
+Without calendar,13,7.0117,7.7558,7.6372
+Without trend,16,7.6334,7.7558,7.5896
+Without activity,15,7.9702,6.983,7.5815
+"Plus pipeline (quotes, POs)",20,7.4613,7.7558,7.777
+Lags only,5,7.524,7.9649,7.9134
+Calendar + trend only,5,6.92,6.9704,7.1839

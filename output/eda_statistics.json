@@ -1,0 +1,29 @@
+{
+  "anova_F": 1.2572559972873556,
+  "anova_p": 0.2643584068073802,
+  "kruskal_p": 0.44353849698681036,
+  "seasonal_strength": 0.14956913315991982,
+  "trend_strength": 0.5461704988495849,
+  "feature_corr": {
+    "ratio_to_year_mean": -0.139,
+    "month_cos": -0.136,
+    "month_sin": -0.054,
+    "is_december": -0.052,
+    "quarter": 0.07,
+    "lines_lag": 0.098,
+    "po_value_lag": 0.132,
+    "lag_1": 0.38,
+    "avg_line_value_lag": 0.386,
+    "lag_6": 0.407,
+    "quoted_value_lag": 0.415,
+    "quoted_value_roll3": 0.431,
+    "lag_2": 0.449,
+    "lag_3": 0.461,
+    "roll_mean_6": 0.541,
+    "lag_12": 0.546,
+    "roll_mean_3": 0.549,
+    "roll_std_3": 0.574,
+    "roll_mean_12": 0.591,
+    "time_index": 0.639
+  }
+}

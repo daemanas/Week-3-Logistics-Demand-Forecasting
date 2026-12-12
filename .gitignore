@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.DS_Store
+~$*.docx
+
+# Derived from CC BY-ND data: not redistributed. Recreate with the Week 1 project.
+dataset/cleaned_logistics_data.csv

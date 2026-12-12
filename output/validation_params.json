@@ -1,0 +1,32 @@
+{
+  "Ridge": {
+    "params": {
+      "alpha": 100
+    },
+    "cv_mae": 3.748423817220709
+  },
+  "Decision Tree": {
+    "params": {
+      "max_depth": 2,
+      "min_samples_leaf": 8
+    },
+    "cv_mae": 3.6507827964743584
+  },
+  "Random Forest": {
+    "params": {
+      "max_depth": 3,
+      "max_features": 0.5,
+      "min_samples_leaf": 3
+    },
+    "cv_mae": 3.7769496772675395
+  },
+  "Gradient Boosting": {
+    "params": {
+      "learning_rate": 0.03,
+      "max_depth": 2,
+      "n_estimators": 100,
+      "subsample": 0.7
+    },
+    "cv_mae": 4.20659510152183
+  }
+}

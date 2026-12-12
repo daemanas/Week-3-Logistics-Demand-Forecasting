@@ -1,0 +1,27 @@
+Shipment lines in cleaned file: 10,324
+Delivery dates run from 2006-05-02 to 2015-09-14
+Lines delivered before 2007-01 (ramp-up years, excluded): 65
+Lines delivered after 2015-08 (incomplete final month, excluded): 21
+Months in the modelling series: 104 (2007-01 to 2015-08)
+Months with zero deliveries: 0
+Lines used: 10,238
+
+       value_musd  quantity_m   lines
+count      104.00      104.00  104.00
+mean        15.59        1.81   98.44
+std          8.55        1.14   35.98
+min          1.60        0.06   21.00
+25%          8.93        0.82   73.00
+50%         14.87        1.78   96.00
+75%         21.72        2.53  121.00
+max         44.27        6.07  236.00
+
+Last six months:
+            value_musd  quantity_m  lines
+month                                    
+2015-03-01       38.19        4.48    123
+2015-04-01       26.41        3.03    104
+2015-05-01       33.09        3.35    137
+2015-06-01       24.97        2.87    100
+2015-07-01       12.29        1.30    170
+2015-08-01       18.54        2.26    121
